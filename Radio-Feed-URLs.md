@@ -4,7 +4,7 @@
 
 *Use these links if server is hosted in the UK (HLS High Quality AAC 320k).*
 
-Edit start_radio.sh and replace `/nonuk/sbr_low/` with `/uk/sbr_high/`.
+Edit `start_radio.sh` and replace `/nonuk/sbr_low/` with `/uk/sbr_high/`.
 
 ### UK links as sourced from radiofeeds.co.uk
 
